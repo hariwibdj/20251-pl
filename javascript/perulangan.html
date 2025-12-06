@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        outline: 0;
+        font-family: "Open Sans", sans-serif;
+      }
+      body {
+        height: 100vh;
+        /* background-image: url(http://abdulrazaknaufal.com/wp-content/uploads/2020/10/petung.jpg); */
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+      }
+
+      .container {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        padding: 20px 25px;
+        width: 300px;
+
+        background-color: rgba(34, 189, 216, 0.7);
+        box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+      }
+      .container h1 {
+        text-align: left;
+        color: #fafafa;
+        margin-bottom: 30px;
+        text-transform: uppercase;
+        border-bottom: 4px solid #2979ff;
+      }
+      .container label {
+        text-align: left;
+        color: #90caf9;
+      }
+      .container form input {
+        width: calc(100% - 20px);
+        padding: 8px 10px;
+        margin-bottom: 15px;
+        border: none;
+        background-color: transparent;
+        border-bottom: 2px solid #2979ff;
+        color: #fff;
+        font-size: 20px;
+      }
+      .container form button {
+        width: 100%;
+        padding: 5px 0;
+        border: none;
+        background-color: #2979ff;
+        font-size: 18px;
+        color: #fafafa;
+      }
+      .form-content {
+        font-size: 18px;
+        color: #0e0303;
+      }
+      h2 {
+        color: #0c0000;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container form-content">
+      <h1>Perulangan</h1>
+      <form action="">
+        Masukkan Angka : <br />
+        <input type="number" name="angka" id="angka" /><br /><br />
+        <button
+          type="button"
+          onclick=" 
+            let ang = document.getElementById('angka').value;
+            let hasil = '';
+            for(let i=1; i<=ang; i++){
+                hasil += i + '<br>';
+            }
+            document.getElementById('result').innerHTML = hasil;
+        "
+        >
+          Tampilkan Perulangan
+        </button>
+        <br /><br />
+
+        <div id="result"></div>
+      </form>
+
+      <script>
+        let namaPerusahaan = "Tech Solutions";
+        function ubahNamaPerusahaan() {
+          namaPerusahaan = "Global Innovations"; // Mengubah variabel global
+          //   console.log(`Nama perusahaan diubah menjadi: ${namaPerusahaan}`);
+        }
+        console.log(`Nama perusahaan sebelum perubahan: ${namaPerusahaan}`); // Output: Nama perusahaan sebelum perubahan: Tech Solutions
+        ubahNamaPerusahaan(); // Output: Nama perusahaan diubah menjadi: Global Innovations
+        console.log(`Nama perusahaan setelah perubahan: ${namaPerusahaan}`); // Output: Nama perusahaan setelah perubahan: Global Innovations
+      </script>
+
+      <script>
+        let x = 10;
+        function test() {
+          let x = 5;
+          document.write(x);
+        }
+        test();
+        document.write(x);
+      </script>
+    </div>
+  </body>
+</html>

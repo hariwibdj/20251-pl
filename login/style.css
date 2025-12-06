@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "poppins", sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: rgb(54, 54, 50);
+}
+.wrapper {
+  width: 420px;
+  padding: 40px 30px;
+  background: gray;
+  color: white;
+}
+
+.wrapper .input-box {
+  position: relative;
+  width: 100%;
+  height: 50px;
+
+  margin: 30px 0;
+}
+
+.input-box input {
+  height: 100%;
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 18px;
+  background: transparent;
+  color: white;
+  padding: 0 15px;
+  border-radius: 40px;
+  border: 2px solid white;
+}
+
+.input-box input::placeholder {
+  color: white;
+  font-size: 16px;
+}
+.input-box i {
+  position: absolute;
+  right: 20px;
+  top: 22px;
+  transform: translateY(-50%);
+  color: white;
+  font-size: 20px;
+}
+.remember-forgot {
+  font-size: 14px;
+  font-weight: 400;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.btn {
+  margin-top: 15px;
+  width: 100%;
+  height: 50px;
+  border: none;
+  outline: none;
+  background: white;
+  color: purple;
+  font-size: 20px;
+  font-weight: 600;
+  border-radius: 40px;
+  cursor: pointer;
+}
+.register-link {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 16px;
+  color: white;
+}
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}

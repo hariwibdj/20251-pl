@@ -1,0 +1,55 @@
+.navbar {
+    position: fixed; /* Menempatkan elemen secara tetap di layar */
+    top: 0; /* Menempel di bagian paling atas layar */
+    left: 0; /* Menempel di bagian paling kiri layar */
+    width: 100%; /* Lebar penuh */
+    background-color: #f8f8f8; /* Warna latar belakang */
+    padding: 10px 0; /* Padding atas dan bawah */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Bayangan untuk tampilan */
+    z-index: 1; /* Memastikan navbar selalu di atas elemen lain */
+}
+.navbar nav ul {
+    list-style: none; /* Menghapus bullet list */
+    margin: 10px;
+    padding: 0px;
+    /* text-align: center; Memusatkan item menu */
+    /* text-align: justify; */
+    text-align: right;
+}
+.navbar nav ul li {
+    display: inline; /* Menampilkan item menu secara horizontal */
+    margin: 0 15px; /* Jarak antar item menu */
+}
+.navbar nav ul li a {
+    text-decoration: none; /* Menghapus garis bawah link */
+    color: #333; /* Warna teks */
+    font-weight: bold;
+}
+.content {
+    height: 2000px; /* Contoh tinggi konten untuk menggulir halaman */
+    padding-top: 60px; /* Menambahkan padding-top agar konten tidak tertutup navbar */
+    /* Tinggi padding-top disesuaikan dengan tinggi navbar Anda */
+}
+.botton-navbar {
+    position: fixed; /* Menempatkan elemen secara tetap di layar */
+    bottom: 0; /* Menempel di bagian paling bawah layar */
+    left: 0; /* Menempel di bagian paling kiri layar */
+    background-color: aqua;
+    width: 100%; /* Lebar penuh */
+    padding: 10px 0; /* Padding atas dan bawah */
+} 
+.botton-navbar ul {
+    list-style: none; /* Menghapus bullet list */
+    margin: 0;
+    padding: 0;
+    text-align: right; /* Memusatkan item menu */
+}.botton-navbar ul li {
+    display: inline; /* Menampilkan item menu secara horizontal */
+    margin: 0 15px; /* Jarak antar item menu */
+}
+.botton-navbar ul li a {
+    text-decoration: none; /* Menghapus garis bawah link */
+    color: #333; /* Warna teks */
+    font-weight: bold;
+}
+   

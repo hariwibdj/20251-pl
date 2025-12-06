@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h2>if tunggal dengan form</h2>
+    <form>
+      Masukkan Angka: <input type="number" id="angkaInput" />
+      <input type="button" value="Cek Angka" onclick="cekAngka()" />
+    </form>
+    <div id="hasilCek">
+      <!-- Hasil pengecekan akan ditampilkan di sini -->
+    </div>
+    <script>
+      function cekAngka() {
+        const angkaInput = document.getElementById("angkaInput").value;
+        const hasilCekDiv = document.getElementById("hasilCek");
+        const angka = parseFloat(angkaInput);
+        if (angka > 0) {
+          hasilCekDiv.innerHTML = "Angka yang dimasukkan adalah positif.";
+        }
+      }
+    </script>
+  </body>
+</html>

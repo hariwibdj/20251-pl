@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>if Tunggal</title>
+  </head>
+  <body>
+    <h2>if tunggal</h2>
+    <form action="">
+      <label for="nilai">Masukkan Nilai Anda:</label>
+      <input type="number" id="nilai" name="nilai" />
+      <button type="button" onclick="periksaNilai()">Submit</button>
+      <div id="keterangan">
+        <!-- keterangan di sini -->
+      </div>
+
+      <script>
+        function periksaNilai() {
+          const nilaiInput = document.getElementById("nilai");
+          const nilai = parseInt(nilaiInput.value);
+          const keteranganDiv = document.getElementById("keterangan");
+          if (nilai >= 75) {
+            keteranganDiv.innerHTML = "Selamat, Anda Lulus!";
+          }
+        }
+      </script>
+    </form>
+  </body>
+</html>

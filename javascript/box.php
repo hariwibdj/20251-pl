@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Javascript | Latihan 2 | Mahasiswa Mercu Buana Bekasi Pemrograman Web Genap 2019
+    </title>
+</head>
+
+<body>
+
+    <script language="Javascript">
+        <!--
+            document.write('<table border=1; align=center; cellpadding=5; cellspacing=0>');
+         
+            for (i=1; i<=100; i++){
+         
+                if (i%2==0) {
+                    document.write('<tr align=center><td bgcolor=blue>' + i + '</td>' + '<td>' + i + '</td></tr>');
+                }
+            
+                else {
+                    document.write('<tr align=center><td>' + i + '</td>' + '<td>' + i + '</td></tr>');
+                }
+            }
+         
+            document.write('</table>');
+        //-->
+    </script>
+    <p align=center> &copy; Mahasiswa Mercu Buana Bekasi Pemrograman Web Genap 2019 </p>
+</body>
+
+</html>

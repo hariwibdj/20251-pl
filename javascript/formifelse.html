@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h2>if else</h2>
+    <form>
+      <label for="age">Masukkan umur Anda:</label>
+      <input type="number" id="age" name="age" required />
+      <input type="submit" value="Submit" onclick="checkAge()" />
+    </form>
+    <div id="keterangan">
+      <!-- keterangan di sini -->
+    </div>
+    <script>
+      function checkAge() {
+        const ageInput = document.getElementById("age");
+        const age = parseInt(ageInput.value);
+        const keteranganDiv = document.getElementById("keterangan");
+        if (age >= 18) {
+          keteranganDiv.innerHTML = "dewasa";
+          console.log("Anda sudah dewasa.");
+        } else {
+          keteranganDiv.innerHTML = "anak-anak";
+          console.log("Anda masih anak-anak.");
+        }
+      }
+    </script>
+  </body>
+</html>
